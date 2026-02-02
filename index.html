@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة مستر محمد هاني</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+body{color:#fff;overflow-x:hidden;position:relative;background:#1a1a2e;}
+#bgCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;}
+header{text-align:center;padding:50px 20px;}
+header img{width:250px;height:250px;border-radius:50%;border:4px solid #00bfff;margin-bottom:15px;box-shadow:0 0 30px rgba(0,191,255,0.8);object-fit:cover;}
+header h1{font-size:40px;margin-bottom:10px;color:#00bfff;}
+header p{font-size:18px;opacity:.9;color:#fff;}
+.container{width:90%;max-width:1100px;margin:auto;}
+.section{background: rgba(0,0,0,0.4);color:#fff;padding:40px;border-radius:20px;margin:30px 0;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+.section h2{text-align:center;margin-bottom:25px;color:#00bfff;}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.feature{background: rgba(0,191,255,0.1);padding:20px;border-radius:15px;text-align:center;box-shadow: 0 0 10px rgba(0,191,255,0.5);}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;text-align:center;}
+.price-box{background: rgba(0,191,255,0.1);padding:25px;border-radius:15px;border:2px solid #00bfff;}
+.price-box h3{margin-bottom:10px;color:#00bfff;}
+button{background:#00bfff;color:#fff;padding:12px 20px;border:none;border-radius:10px;cursor:pointer;transition:.3s;font-weight:bold;}
+button:hover{background:#0095cc;}
+.whatsapp-float{position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;padding:15px 18px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,.3);}
+footer{text-align:center;padding:20px;margin-top:30px;color:#fff;}
+</style>
+</head>
+<body>
+
+<canvas id="bgCanvas"></canvas>
+
+<header>
+<img src="WhatsApp Image 2026-02-01 at 4.23.12 PM.jpeg" alt="صورة المهندس محمد هاني">
+<h1>منصة المهندس محمد هاني</h1>
+<p>شرح مبسط + متابعة مستمرة + امتحانات أسبوعية</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>لماذا تختار المنصة؟</h2>
+<div class="features">
+<div class="feature">شرح تفاعلي سهل وبسيط</div>
+<div class="feature">متابعة مع ولي الأمر</div>
+<div class="feature">امتحانات وتقييم أسبوعي</div>
+<div class="feature">ملازم وواجبات PDF</div>
+</div>
+</div>
+
+<div class="section">
+<h2>الأسعار</h2>
+<div class="pricing">
+<div class="price-box">
+<h3>حصة فردي</h3>
+<p>جنيه 200 في الشهر</p>
+</div>
+<div class="price-box">
+<h3>حصة جروب</h3>
+<p>جنيه 50</p>
+</div>
+<div class="price-box">
+<h3>اشتراك شهري</h3>
+<p>100 جنيه</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>احجز حصتك الآن</h2>
+<form onsubmit="sendBooking(); return false;">
+<input type="text" id="name" placeholder="اسم الطالب" required>
+<select id="grade" required>
+<option value="">اختر المرحلة</option>
+<option>ابتدائي</option>
+<option>إعدادي</option>
+<option>ثانوي</option>
+</select>
+<input type="text" id="parent" placeholder="رقم ولي الأمر" required>
+<input type="date" id="date" required>
+<input type="time" id="time" required>
+<button type="submit">تأكيد الحجز</button>
+</form>
+</div>
+
+<div class="section">
+<h2>طريقة الدفع</h2>
+<p>الدفع عن طريق **محفظة الكاش فقط**:</p>
+<div class="price-box">
+<p>رقم المحفظة: <b>01018943376</b></p>
+<p>بعد التحويل اضغط على الزر لإرسال رسالة الدفع مباشرة عبر واتساب:</p>
+<button onclick="openWhatsAppPayment()">أرسل رسالة الدفع</button>
+</div>
+</div>
+
+<div class="section">
+<h2>ملازم الشرح</h2>
+<p>اضغط لتحميل الملازم:</p>
+<p>هيتم تنزيل الملازم عند توفيرها</p>
+<ul>
+<li><a href="#" target="_blank">مذكرة الجبر</a></li>
+<li><a href="#" target="_blank">مذكرة الهندسة</a></li>
+<li><a href="#" target="_blank">مذكرة التكامل</a></li>
+<li><a href="#" target="_blank">مذكرة التفاضل</a></li>
+</ul>
+</div>
+
+</div>
+
+<a class="whatsapp-float" href="https://wa.me/201018943376" target="_blank">
+راسلني على واتساب
+</a>
+
+<footer>
+©️ 2026 منصة مستر محمد هاني - جميع الحقوق محفوظة
+</footer>
+
+<script>
+// حجز الحصص
+function sendBooking() {
+  var name = document.getElementById("name").value;
+  var grade = document.getElementById("grade").value;
+  var parent = document.getElementById("parent").value;
+  var date = document.getElementById("date").value;
+  var time = document.getElementById("time").value;
+
+  // التعديل هنا: استخدام \n بدلاً من %0A
+  var message = "حجز جديد" + "\n" +
+                "الاسم: " + name + "\n" +
+                "المرحلة: " + grade + "\n" +
+                "رقم ولي الأمر: " + parent + "\n" +
+                "التاريخ: " + date + "\n" +
+                "الوقت: " + time;
+
+  // تأكد من استخدام encodeURIComponent لضمان تحويل المسافات والأسطر بشكل صحيح
+  window.open("https://wa.me/201018943376?text=" + encodeURIComponent(message));
+}
+
+// فتح واتساب بعد الدفع
+function openWhatsAppPayment(){
+  const message = "تم الدفع عبر محفظة الكاش 01018943376. أرسل صورة الدفع هنا 📸";
+  window.open("https://wa.me/201018943376?text=" + encodeURIComponent(message), "_blank");
+}
+
+// ------------------ الخلفية الديناميكية -------------------
+const canvas = document.getElementById('bgCanvas');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let tools = [];
+for(let i=0;i<50;i++){
+    tools.push({
+        x: Math.random()*canvas.width,
+        y: Math.random()*canvas.height,
+        size: 20 + Math.random()*15,
+        dx: (Math.random()-0.5)*0.3,
+        dy: (Math.random()-0.5)*0.3,
+        color: `rgba(0,191,255,${0.4+Math.random()*0.6})`
+    });
+}
+
+function drawTools(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    tools.forEach(t=>{
+        ctx.fillStyle = t.color;
+        ctx.beginPath();
+        ctx.rect(t.x,t.y,t.size/2,t.size/2);
+        ctx.fill();
+        t.x += t.dx;
+        t.y += t.dy;
+        if(t.x>canvas.width) t.x=0;
+        if(t.x<0) t.x=canvas.width;
+        if(t.y>canvas.height) t.y=0;
+        if(t.y<0) t.y=canvas.height;
+    });
+    requestAnimationFrame(drawTools);
+}
+drawTools();
+
+window.addEventListener('resize',()=>{
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
